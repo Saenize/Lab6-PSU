@@ -1,0 +1,14 @@
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\bin\Debug\net10.0\lab 6 task 1.exe
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\bin\Debug\net10.0\lab 6 task 1.deps.json
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\bin\Debug\net10.0\lab 6 task 1.runtimeconfig.json
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\bin\Debug\net10.0\lab 6 task 1.dll
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\bin\Debug\net10.0\lab 6 task 1.pdb
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\lab 6 task 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\lab 6 task 1.AssemblyInfoInputs.cache
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\lab 6 task 1.AssemblyInfo.cs
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\lab 6 task 1.csproj.CoreCompileInputs.cache
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\lab 6 task 1.dll
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\refint\lab 6 task 1.dll
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\lab 6 task 1.pdb
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\lab 6 task 1.genruntimeconfig.cache
+C:\Users\Артём\Desktop\лабораторные по ЯП F#\6 lab\lab 6 task 1\obj\Debug\net10.0\ref\lab 6 task 1.dll
