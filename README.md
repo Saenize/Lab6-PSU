@@ -34,8 +34,8 @@
 Пример выполнения представлен в классе Program в метода Main
 ### Тестирование
 
-![alt text](image.png)
-![alt text](image-1.png)
+![alt text](image-5.png)
+![alt text](image-6.png)
 
 ## Задачи 2 и 3
 
